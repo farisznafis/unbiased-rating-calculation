@@ -1,0 +1,7 @@
+# No Git LFS on this branch. Large files belong on Kaggle / Hugging Face (see README).
+* text=auto eol=lf
+*.ipynb text eol=lf
+*.png binary
+*.jpg binary
+*.pdf binary
+*.parquet binary

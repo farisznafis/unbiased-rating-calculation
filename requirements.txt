@@ -1,0 +1,8 @@
+# Exact runtime pins (resolved 2026-11-27, Python 3.14). Some of these need Python >= 3.12.
+# On Kaggle / older Pythons use `pip install -e .` instead, which uses the ranges in pyproject.toml.
+numpy==2.5.5
+pandas==3.1.1
+pyarrow==26.0.1
+PyYAML==6.0.4
+scikit-learn==1.9.1
+scipy==1.18.1

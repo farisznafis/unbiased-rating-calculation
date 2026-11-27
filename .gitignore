@@ -1,0 +1,45 @@
+# --- data (downloaded / regenerated, never committed) ---
+data/raw/
+data/interim/
+!data/gold/
+
+# --- models & serialized artifacts ---
+models/
+*.pickle
+*.pkl
+*.keras
+*.h5
+*.hdf5
+*.safetensors
+*.bin
+*.pt
+*.onnx
+
+# --- notebooks ---
+.ipynb_checkpoints/
+
+# --- python ---
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+build/
+dist/
+.venv/
+venv/
+.pytest_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# --- secrets / local config ---
+.env
+.env.*
+kaggle.json
+
+# --- OS / editor ---
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
