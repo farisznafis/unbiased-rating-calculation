@@ -5,10 +5,12 @@ can be misleading. This project estimates the rating a review's *text* implies, 
 rating–text inconsistency against a human-labelled gold set, and recomputes app-level ratings.
 
 > **Status: work in progress.** v2 is a methodological rework of my undergraduate thesis. See
-> [`POLISH_BRIEF.md`](POLISH_BRIEF.md) for the audit of the original work, the research questions and the plan.
-> The original thesis is preserved unchanged at tag
-> [`thesis-original`](https://github.com/farisznafis/unbiased-rating-calculation/tree/thesis-original),
+> [`docs/ROADMAP.md`](docs/ROADMAP.md) for the problem definition, the research questions and the plan.
+> The original thesis is preserved unchanged on the
+> [`main`](https://github.com/farisznafis/unbiased-rating-calculation/tree/main) branch,
 > and its notebooks (outputs stripped) are in [`legacy/`](legacy/).
+> What is wrong with the original, with code and thesis citations: [`KNOWN_ISSUES.md`](KNOWN_ISSUES.md).
+> What it reported, with the split behind every number: [`docs/RESULTS.md`](docs/RESULTS.md).
 
 ## Get the code
 
@@ -44,6 +46,8 @@ Raw data is **not** stored in git. It will be fetched into `data/raw/` by
 | `src/urc/` | Python package (pipeline code, added phase by phase) |
 | `tests/` | Unit tests |
 | `legacy/` | Original thesis notebooks, outputs stripped, logic untouched |
+| `KNOWN_ISSUES.md` | Issues in the original thesis (A1–A12, T1–T9) |
+| `docs/` | v2 plan (`ROADMAP.md`), thesis results as reported (`RESULTS.md`) and their figures (`figures/`) |
 | `data/` | `raw/` and `interim/` are gitignored; `gold/` (human labels) is committed |
 
 ## License

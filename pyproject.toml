@@ -31,7 +31,7 @@ dev = [
 
 [project.urls]
 Repository = "https://github.com/farisznafis/unbiased-rating-calculation"
-"Original thesis" = "https://github.com/farisznafis/unbiased-rating-calculation/tree/thesis-original"
+"Original thesis" = "https://github.com/farisznafis/unbiased-rating-calculation/tree/main"
 
 [tool.setuptools.packages.find]
 where = ["src"]

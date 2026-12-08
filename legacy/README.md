@@ -4,13 +4,17 @@ These are the notebooks from the undergraduate thesis as submitted, kept here fo
 **The logic is unchanged.** The only edit is that outputs and execution counts were stripped
 (the originals held about 137 MB of output, 105 MB of it in the VADER notebook alone).
 
-- Full originals, with outputs, pickles and model checkpoints: tag
-  [`thesis-original`](https://github.com/farisznafis/unbiased-rating-calculation/tree/thesis-original)
+- Full originals, with outputs, pickles and model checkpoints: the
+  [`main`](https://github.com/farisznafis/unbiased-rating-calculation/tree/main) branch
   (the `main` branch is the same commit).
-- Audit IDs (A1–A12) refer to the audit table in [`../POLISH_BRIEF.md`](../POLISH_BRIEF.md#2-audit-of-the-original-thesis-what-is-wrong).
+- Audit IDs (A1–A12) refer to the audit table in [`../docs/ROADMAP.md`](../docs/ROADMAP.md#2-audit-of-the-original-thesis).
   How v2 fixes each one will be documented in `CHANGELOG_FROM_THESIS.md`.
+- Each issue, with the notebook cell, the saved output and the thesis page, is written up in
+  [`../KNOWN_ISSUES.md`](../KNOWN_ISSUES.md). It also covers issues found by comparing the thesis
+  with these notebooks (T1–T9). The most important one is T1: the thesis's reported results do not
+  come from any notebook here.
 - These notebooks are **not runnable from this branch**. They expect `App_Reviews.csv`, `Pickle/`,
-  `models/` and other files in the repo root, which exist only at the tag.
+  `models/` and other files in the repo root, which exist only on `main`.
 
 Suggested reading order (the order the pipeline ran in):
 
